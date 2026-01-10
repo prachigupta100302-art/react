@@ -1,0 +1,27 @@
+npm
+npm init=     
+ Set-ExecutionPolicy RemoteSigned  for npm installation
+
+normal dependency or dev dependency
+bandaler:-
+npm vite
+npm parcel
+npm  web pack
+npm esbuild
+npm rollup
+
+
+
+
+npm install -D parcel  :- for npm parcel installation we use this
+
+^  this is symbul is known as caret
+
+
+trasitive dependency
+
+
+main 3 command
+git add
+git commit -m "  jo bhi yaad rakhne keliye likhna ha"
+git push

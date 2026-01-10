@@ -1,0 +1,18 @@
+{
+  "name": "prachireact",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "react"
+  },
+  "author": "prachi",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
